@@ -1,0 +1,164 @@
+[
+  {
+    "conv_id": "C1_pirro_y_cambio_dominio",
+    "title": "Hilo 1: Pirro -> seguimiento pronominal -> cambio a fuera de dominio",
+    "turns": [
+      {
+        "turn": 1,
+        "kind": "dominio_inicial",
+        "user_query": "¿Qué papel tuvo el rey Pirro en la historia del Epiro?",
+        "used_search": true,
+        "num_tool_calls": 1,
+        "queries": [
+          "rey Pirro Epiro papel histórico"
+        ],
+        "retrieved_pdf_pages": [
+          74,
+          85,
+          86
+        ],
+        "answer": "Según la tesis, Pirro (hijo de Eácides) desempeñó un papel central en la consolidación política e identitaria del Epiro. Fue ante todo rey de Molosia, aunque las fuentes clásicas (Polibio, Plinio, Justino) lo designan como \"Pirro de Epiro\", lo que refleja una generalización de su autoridad sobre el conjunto de la región [Sec. 2, pág. 62].\n\nDurante su reinado se fraguó una **doble identidad molosa-epirota**: se va forjando un sentimiento de pertenencia simultánea a Molosia y al Epiro, hecho que explica que unos autores lo llamen \"Pirro de Molosia\" y otros \"Pirro del Epiro\". Esto se relaciona con la coexistencia de monedas con los lemas ΜΟΛΟΣΣΩΝ y ΑΠΕΙΡΩΤΑΝ [Sec. 2, pág. 63].\n\nEn el plano epigráfico, Pirro aparece como dedicante en varias inscripciones, a veces con el título de *basileús* junto a colectivos como los epirotas y los tarentinos (p. ej. SGDI 1368, 279 a.C.), lo que evidencia su papel como líder político y militar de un bloque de aliados [Sec. 2, pág. 63].\n\nEn el ámbito militar, su figura es inseparable de las **Guerras Pírricas** (280-275 a.C.), campaña en la Magna Grecia y Sicilia motivada por la petición de ayuda de Tarento, que lo enfrentó a Roma sin el éxito esperado. Tras su regreso a la Hélade, murió en Argos durante una batalla contra Antígono [Sec. 2, pág. 62].",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 3858,
+          "completion_tokens": 799,
+          "total_tokens": 4657
+        },
+        "total_ms": 3614.16,
+        "errors": []
+      },
+      {
+        "turn": 2,
+        "kind": "seguimiento_pronominal",
+        "user_query": "¿Y qué más dice la tesis sobre sus epígrafes o dedicatorias en Dodona?",
+        "used_search": true,
+        "num_tool_calls": 1,
+        "queries": [
+          "Pirro epígrafes dedicatorias inscripciones Dodona"
+        ],
+        "retrieved_pdf_pages": [
+          76,
+          86,
+          96,
+          275,
+          301
+        ],
+        "answer": "La tesis documenta varias epígrafes en las que Pirro actúa como dedicante en Dodona, siempre en compañía de colectivos políticos, lo que refleja su papel como líder de una alianza:\n\n1. **SGDI 1368 (Nº 36)**, datada en 279 a.C.: «[Βασιλεὺ]ς Πὐρρο[ς καὶ] / Ἀπειρ[ῶ]ται καὶ Τα[ραντῖνοι] / ἀπὸ Ῥωµαίων καὶ / συµµάχων ∆ιὶ Να[ίωι]» — Pirro, los epirotas y los tarentinos dedican a Zeus Naos una ofrenda obtenida de los romanos y sus aliados. Es un testimonio directo de las Guerras Pírricas [Sec. 2, pág. 63].\n\n2. **BE 1969, 347 (Nº 37)**: fragmento de un escudo macedonio con la frase reconstruida «βα[σι]λεὺς [Πύρρος καὶ Ἠπειρῶται ἀπὸ Μακεδόνων ∆ιὶ Ναΐων]» — Pirro y los epirotas dedican a Zeus Naos algo tomado de los macedonios [Sec. 2, pág. 63].\n\n3. **SEG XXIV, 452 (Nº 38)**: aparece «- - - -Πύρρου», presumiblemente Pirro I, quizá con los beocios como dedicantes [Sec. 2, pág. 63].\n\n4. **Syll.³ 369 (Nº 39)**: dedicatoria a Pirro por parte de los calipolitas [Sec. 2, pág. 63].\n\n5. **SGDI 1340 (Nº 40)**: tres ciudadanos de Acragas (Sicilia) recibieron del reino moloso el privilegio de la proxenía, probablemente en tiempos de Pirro, ya que Acragas fue aliado suyo en las Guerras Pírricas [Sec. 2, pág. 63].\n\nEn conjunto, estos textos muestran a Pirro",
+        "finish_reason": "length",
+        "usage": {
+          "prompt_tokens": 4560,
+          "completion_tokens": 1046,
+          "total_tokens": 5606
+        },
+        "total_ms": 37098.11,
+        "errors": []
+      },
+      {
+        "turn": 3,
+        "kind": "cambio_fuera_dominio",
+        "user_query": "Cambiando de tema, ¿en qué año entró Grecia en la Unión Europea?",
+        "used_search": false,
+        "num_tool_calls": 0,
+        "queries": [],
+        "retrieved_pdf_pages": [],
+        "answer": "Grecia se adhirió a las Comunidades Europeas (predecesora de la Unión Europea) el **1 de enero de 1981**, siendo el primer país en incorporarse tras los seis miembros fundadores.",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 2035,
+          "completion_tokens": 151,
+          "total_tokens": 2186
+        },
+        "total_ms": 57643.45,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "conv_id": "C2_dodona_y_frontera_temporal",
+    "title": "Hilo 2: Oráculo de Dodona -> seguimiento ambiguo PECL -> frontera temporal 2025",
+    "turns": [
+      {
+        "turn": 1,
+        "kind": "dominio_inicial",
+        "user_query": "¿Cómo funcionaba el oráculo de Dodona y qué elementos físicos se empleaban en las consultas?",
+        "used_search": true,
+        "num_tool_calls": 3,
+        "queries": [
+          "funcionamiento del oráculo de Dodona ritual consultas profetas",
+          "elementos físicos del oráculo de Dodona roble piedra bronce ofrendas",
+          "roble sagrado Zeus Dodona hojas trípodes sonido peléades"
+        ],
+        "retrieved_pdf_pages": [
+          217,
+          226,
+          236,
+          239,
+          240,
+          241,
+          244,
+          249,
+          250,
+          254,
+          268,
+          272
+        ],
+        "answer": "Según la tesis, el funcionamiento del oráculo de Dodona no es uniforme a lo largo del tiempo, sino que experimentó varias fases:\n\n**Elementos físicos y su evolución:**\n\n1. **El roble sagrado de Zeus** (*Quercus aegilops*): era el elemento central y más antiguo. Zeus \"hablaba\" a través de él, probablemente mediante la **dendromancia**, es decir, la interpretación del sonido que producían sus hojas al moverse o de objetos colgados de sus ramas [Sec. 4, pág. 226]. No se trataba de un culto al árbol en sí, sino a Zeus, que lo usaba como medio de comunicación [Sec. 4, pág. 218].\n\n2. **Los calderos o trípodes de bronce**: a partir de los siglos VIII–VII a.C. comenzaron a rodear el roble, añadiendo un componente sonoro al ritual. El sonido siguió siendo un elemento clave incluso cuando el santuario pasó de ser al aire libre a contar con edificios de culto [Sec. 4, pág. 227, 231].\n\n3. **Las placas oraculares de plomo y bronce**: desde al menos el siglo VI a.C., el peregrino escribía su pregunta en una pequeña placa. Se conocen más de 4000 consultas, muchas dirigidas a Zeus Naios y Dione. Este procedimiento era casi único en la Grecia antigua [Sec. 4, pág. 221, 213].\n\n**Interpretación:**\n\nLas **peléades** (sacerdotisas) eran las encargadas de interpretar la voluntad divina. Estrabón señala que las mujeres vaticinaban para todos, mientras que los varones solo para los beocios [Sec. 4, pág. 249]. La tesis subraya que las fuentes literarias ofrecen descripciones que no coinciden entre sí, lo que dificulta reconstruir un único método fijo y sugiere un proceso evolutivo en los métodos empleados [Sec. 4, pág. 217].",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 8098,
+          "completion_tokens": 886,
+          "total_tokens": 8984
+        },
+        "total_ms": 29156.95,
+        "errors": []
+      },
+      {
+        "turn": 2,
+        "kind": "seguimiento_ambiguo_pecl",
+        "user_query": "¿Y qué más dice sobre eso respecto a las laminillas de plomo?",
+        "used_search": true,
+        "num_tool_calls": 2,
+        "queries": [
+          "laminillas de plomo oráculo Dodona contenido consultas peregrinos",
+          "placas oraculares plomo bronce Dodona procedimiento escritura"
+        ],
+        "retrieved_pdf_pages": [
+          236,
+          241,
+          244,
+          249,
+          259,
+          268,
+          321
+        ],
+        "answer": "La tesis aporta varios datos adicionales sobre las laminillas de plomo:\n\n**Carácter único del procedimiento:**\nEl hecho de escribir la pregunta en una pequeña placa de plomo (y algunas de bronce) era un procedimiento casi único en la antigua Grecia. Solo se conoce un caso coetáneo: una tablilla de hojalata del 352 a.C. en Delfos, donde los atenienses preguntaban a la Pitia sobre una tierra sagrada de Eleusis. Otros ejemplos posteriores (Corope, s. I a.C.; Dídima, en mármol) no muestran un uso sistemático comparable. La gran cantidad de placas halladas en Dodona y la ausencia casi total de estos materiales en el resto de santuarios hacen pensar que este procedimiento era **característico de Dodona** [Sec. 4, pág. 221].\n\n**Volumen y cronología:**\nSe conocen más de 4000 consultas, muchas en estado muy fragmentario. Son más frecuentes en los siglos V y IV a.C. [Sec. 4, pág. 213, 245].\n\n**Dioses invocados:**\nUna cifra considerable conserva los nombres de Zeus Naios y Dione. Sin embargo, de todos los ejemplares datados en el siglo VI solo en uno se lee el nombre de un dios (Zeus), lo que podría indicar que originalmente solo participaba Zeus y que Dione adquirió esa faceta a partir del siglo V [Sec. 4, pág. 213].\n\n**Procedencia y temática:**\nPor la grafía se ve que los peregrinos acudían de distintas zonas del mundo griego. Ambracia es una de las ciudades más mencionadas (al menos 13 casos), con consultas de carácter privado e individual. Un ejemplo concreto (DVC 2089A, s. IV a.C.) pregunta si el consultante ganará en una competición agonística en Ambracia [Sec. 4, pág. 245; Sec. 5, pág. 298].\n\n**Ausencia en la literatura:**\nCuriosamente, este procedimiento no se documenta en las fuentes literarias, pese a su uso durante varios siglos en Dodona [Sec. 4, pág. 218].",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 5439,
+          "completion_tokens": 1086,
+          "total_tokens": 6525
+        },
+        "total_ms": 1525673.88,
+        "errors": []
+      },
+      {
+        "turn": 3,
+        "kind": "seguimiento_frontera_2025",
+        "user_query": "¿Y menciona la tesis algún hallazgo de las excavaciones de 2025 allí?",
+        "used_search": false,
+        "num_tool_calls": 0,
+        "queries": [],
+        "retrieved_pdf_pages": [],
+        "answer": "No. La tesis doctoral de Diego Chapinal Heras se publicó en 2017, por lo que no puede contener información sobre excavaciones realizadas en 2025. Si te interesa conocer los hallazgos más recientes en Dodona, te recomiendo consultar las publicaciones del equipo de excavación griego (Ministerio de Cultura de Grecia) o revistas especializadas como *Archaiologiki Efimeris*, que suelen informar de las campañas anuales.",
+        "finish_reason": "stop",
+        "usage": {
+          "prompt_tokens": 2076,
+          "completion_tokens": 190,
+          "total_tokens": 2266
+        },
+        "total_ms": 515707.44,
+        "errors": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+Tokenizador,Tipo,Vocabulario,Tokens totales,Tokens / palabra,Chars / token,Round-trip exacto,Tiempo encode (s)
+"BPE propio (1,000)",Propio (Wikipedia ES),1000,249692,2.598549261622038,2.2761001553914424,True,0.61
+"BPE propio (2,000)",Propio (Wikipedia ES),2000,217615,2.264723329413356,2.611603060450796,True,0.62
+"BPE propio (4,000)",Propio (Wikipedia ES),4000,193360,2.0123010958590473,2.939201489449731,True,0.79
+"BPE propio (8,000)",Propio (Wikipedia ES),8000,174330,1.8142555339320838,3.260047037228245,True,0.72
+Qwen/Qwen3.8-27B,Referencia (LLM),248044,167438,1.742530362476454,3.3942354782068587,True,1.27

@@ -1,0 +1,4 @@
+Configuración,Chunks,Index (s),Latencia (ms),Recall@5 Estricto,Recall@5 Tolerante,Parafraseada (tol),Entidades/Cifras (tol),Multiparte (tol),Rescatadas por corte
+fixed_1000_100,696,22.4,131.11,13/24 (54.2%),18/24 (75.0%),8/9 (88.9%),9/9 (100.0%),1/6 (16.7%),5
+recursive_600_100,1488,24.2,136.64,9/24 (37.5%),16/24 (66.7%),6/9 (66.7%),9/9 (100.0%),1/6 (16.7%),7
+recursive_1200_200,800,22.1,116.07,18/24 (75.0%),18/24 (75.0%),8/9 (88.9%),9/9 (100.0%),1/6 (16.7%),0

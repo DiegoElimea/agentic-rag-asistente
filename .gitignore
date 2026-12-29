@@ -1,0 +1,30 @@
+# Secretos y entorno
+.env
+.venv/
+env/
+
+# Cachés de Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Memoria del proyecto
+Memoria.pdf
+
+# Texto de la tesis y artefactos que lo contienen: no se redistribuyen (ver data/corpus/README.txt)
+data/corpus/corpus_paginas.json
+data/corpus/corpus_texto.txt
+outputs/qdrant_db/
+outputs/fase2_winning_chunks.json
+outputs/fase2_rag_directo_respuestas.json
+outputs/fase3_agente_respuestas.json
+outputs/candidatos_pasajes_eval.json
+outputs/candidatos_pasajes_eval.txt
+*.pdf
+
+# Temporales
+.qdrant_tmp/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

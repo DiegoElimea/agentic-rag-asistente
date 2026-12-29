@@ -1,0 +1,22 @@
+{
+  "winning_config": {
+    "name": "recursive_1200_200",
+    "label": "RecursiveCharacterTextSplitter (1200 / 200)",
+    "strategy": "recursive",
+    "separators": [
+      "\n\n",
+      "\n",
+      ". ",
+      " ",
+      ""
+    ],
+    "chunk_size": 1200,
+    "chunk_overlap": 200
+  },
+  "collection_name": "epiro_rag_v1",
+  "embedding_model": "jinaai/jina-embeddings-v5-text-nano",
+  "embedding_dim": 768,
+  "num_chunks": 800,
+  "recall_strict": 0.75,
+  "recall_tolerant": 0.75
+}

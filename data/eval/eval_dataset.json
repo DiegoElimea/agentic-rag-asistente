@@ -1,0 +1,524 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "domain": "Historia antigua del Epiro y santuario de Dodona",
+    "source_document": "El Epiro y Dodona: vías y comunicaciones en torno al santuario (Diego Chapinal Heras, UCM, 2017)",
+    "source_url": "https://hdl.handle.net/20.500.14352/22764",
+    "sections_included": ["sec_2", "sec_4", "sec_5"],
+    "total_questions": 30,
+    "in_domain_count": 24,
+    "out_of_domain_count": 6,
+    "distribution_by_type": {
+      "parafraseada": 9,
+      "entidades_cifras": 9,
+      "multiparte": 6,
+      "fuera_dominio": 6
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "in_domain": true,
+      "type": "parafraseada",
+      "section_id": "sec_2",
+      "question": "¿Cómo evolucionó el sentimiento de pertenencia colectiva en el Epiro cuando surgieron las organizaciones confederales desde el siglo IV a.C.?",
+      "reference_answer": "Primero se desarrolló una identidad étnica de carácter local o en un área reducida —aparentemente anterior al desarrollo federal— y posteriormente tuvo lugar un proceso gradual de etnogénesis en torno al Epiro como entidad unificada.",
+      "reference_passages": [
+        {
+          "section_id": "sec_2",
+          "pdf_page": 51,
+          "thesis_page": 28,
+          "text": "a partir del s. IV comenzaron a formarse entidades federales en el territorio epirota, y en este proceso paulatinamente se desarrollará una identidad étnica, primero de índole local o en un área de extensión reducida (y aparentemente previa al desarrollo federal), y luego un proceso de etnogénesis en torno al Epiro como entidad unida."
+        }
+      ],
+      "notes": "Parafraseada sobre S2-03 (identidad étnica y etnogénesis sin repetir los términos clave literales del fragmento)."
+    },
+    {
+      "id": "Q02",
+      "in_domain": true,
+      "type": "parafraseada",
+      "section_id": "sec_2",
+      "question": "¿Qué distinción conceptual existe en la historiografía entre las nociones griegas de koinon y ethnos, y qué confusión suele darse en las fuentes clásicas?",
+      "reference_answer": "Aunque algunos autores antiguos los confunden (como al referirse a la Confederación Aquea o la Licia), su significado es diferente: el koinon está vinculado al ámbito político, mientras que el ethnos designa a la nación o al pueblo.",
+      "reference_passages": [
+        {
+          "section_id": "sec_2",
+          "pdf_page": 62,
+          "thesis_page": 39,
+          "text": "En ocasiones se confunde también con ethnos, como ocurre cuando algunos autores antiguos hablaban de la Confederación Aquea o la Licia. Sin embargo, su significado es muy distinto, pues el koinon está vinculado al ámbito político, mientras que el ethnos se refiere a la nación o el pueblo 200."
+        }
+      ],
+      "notes": "Parafraseada sobre S2-05 (diferencia entre koinon y ethnos)."
+    },
+    {
+      "id": "Q03",
+      "in_domain": true,
+      "type": "parafraseada",
+      "section_id": "sec_2",
+      "question": "¿Con qué argumento sostiene Tréheux que la confederación epirota estuvo dirigida por una sola autoridad máxima en lugar de una magistratura colegiada?",
+      "reference_answer": "Tréheux recuerda que en los demás koina conocidos siempre hubo un único estratego y plantea que Tito Livio pudo traducir de forma imprecisa varios cargos políticos usando praetor no solo para el estratego, defendiendo así un único gobernante en el Koinon Epirota.",
+      "reference_passages": [
+        {
+          "section_id": "sec_2",
+          "pdf_page": 94,
+          "thesis_page": 71,
+          "text": "Tréheux recuerda que en los demás koina conocidos siempre hubo un único estratego y que quizá Tito Livio traduce mal algunos términos de la jerarquía política, interpretando como pretor ( praetor ) no solo al estratego. De este modo, concluye defendiendo que habría un único gobernante en el Koinon Epirota 407."
+        }
+      ],
+      "notes": "Parafraseada sobre S2-11 (argumento de Tréheux sobre el gobierno único del Koinon Epirota)."
+    },
+    {
+      "id": "Q04",
+      "in_domain": true,
+      "type": "entidades_cifras",
+      "section_id": "sec_2",
+      "question": "¿Quién dejó la primera mención escrita conservada del Epiro (τῆς Ἠπείρου), en qué fechas vivió, y cuáles son las tres áreas principales de su geografía humana?",
+      "reference_answer": "La primera referencia escrita conservada corresponde a Hecateo de Mileto (550-476 a.C.), con la expresión τῆς Ἠπείρου. Las tres áreas principales de la geografía humana del Epiro son Tesprotia, Molosia y Caonia, correspondientes a los tres ethne epirotas principales.",
+      "reference_passages": [
+        {
+          "section_id": "sec_2",
+          "pdf_page": 53,
+          "thesis_page": 30,
+          "text": "La primera referencia escrita que se ha conservado en la que se menciona la región es de Hecateo de Mileto: τῆς Ἠπείρου (550-476 a.C.) 135. En el ámbito de la geografía humana, se pueden distinguir fundamentalmente tres áreas: Tesprotia, Molosia y Caonia, nombres dados por los tres ethne epirotas principales."
+        }
+      ],
+      "notes": "Entidades, griego antiguo y fechas exactas sobre S2-04."
+    },
+    {
+      "id": "Q05",
+      "in_domain": true,
+      "type": "entidades_cifras",
+      "section_id": "sec_2",
+      "question": "¿Qué fecha y contenido dedicatorio tienen los epígrafes SGDI 1368 (Nº 36) y BE 1969, 347 (Nº 37) vinculados a Pirro?",
+      "reference_answer": "SGDI 1368 (Nº 36), fechado en el 279 a.C. durante las Guerras Pírricas, es una dedicatoria a Zeus Naios hecha por el rey Pirro, los epirotas y los tarentinos con botín tomado a los romanos y sus aliados. BE 1969, 347 (Nº 37) es un fragmento de escudo macedonio dedicado a Zeus Naios por el rey Pirro y los epirotas a partir de los macedonios.",
+      "reference_passages": [
+        {
+          "section_id": "sec_2",
+          "pdf_page": 86,
+          "thesis_page": 63,
+          "text": "En el marco de las Guerras Pírricas tenemos SGDI 1368 (Nº 36), datado en 279 a.C., que reza: “[Βασιλεὺ]ς Πὐρρο [ς καὶ] / Ἀπειρ [ῶ]ται καὶ Τα [ραντῖνοι ] / ἀπὸ Ῥωµαίων καὶ / συµµάχων ∆ιὶ Να [ίωι ]”; BE 1969, 347 (Nº 37), un fragmento de escudo macedonio, con la siguiente frase reconstruida: βα [σι ]λεὺς [ Πύρρος καὶ Ἠπειρῶται ἀπὸ Μακεδόνων ∆ιὶ Ναΐων ];"
+        }
+      ],
+      "notes": "Siglas epigráficas exactas (SGDI 1368, BE 1969, 347), fecha y griego sobre S2-10; excelente caso para Fase 4."
+    },
+    {
+      "id": "Q06",
+      "in_domain": true,
+      "type": "entidades_cifras",
+      "section_id": "sec_2",
+      "question": "Según el relato de Plutarco sobre el saqueo romano del Epiro, ¿qué regiones fueron las más castigadas y cuántas ciudades destruidas y habitantes esclavizados se cifran?",
+      "reference_answer": "Las zonas sometidas a un saqueo sistemático fueron principalmente Molosia y el sur de Tesprotia, con un balance de setenta ciudades destruidas y 150.000 habitantes esclavizados según Plutarco.",
+      "reference_passages": [
+        {
+          "section_id": "sec_2",
+          "pdf_page": 97,
+          "thesis_page": 74,
+          "text": "Las regiones castigadas fueron sometidas a un saqueo sistemático, fundamentalmente Molosia y el sur de Tesprotia 430. El resultado, relatado con cierto detalle por Plutarco, además de por otros autores 431, fue la destrucción de setenta ciudades y la esclavización de 150.000 habitantes."
+        }
+      ],
+      "notes": "Cifras concretas y nombres propios sobre S2-12."
+    },
+    {
+      "id": "Q07",
+      "in_domain": true,
+      "type": "multiparte",
+      "section_id": "sec_2",
+      "question": "Por un lado, ¿qué hecho dinástico dio origen al Koinon Epirota en el 232 a.C. y cuándo fue disuelto por Roma? Por otro, ¿cómo describe Larsen el supuesto breve periodo de gobierno sin basileia?",
+      "reference_answer": "El Koinon Epirota se formó en el 232 a.C. al extinguirse la dinastía Eácida y la monarquía molosa, y fue disuelto con la llegada de Roma a Grecia en el 167 a.C. (aunque luego reaparecería). Respecto al breve periodo sin basileia, Larsen opina que el soberano fue sustituido por un estratego con mando anual o, más probablemente, por un grupo de tres en el que sobresaldría uno.",
+      "reference_passages": [
+        {
+          "section_id": "sec_2",
+          "pdf_page": 64,
+          "thesis_page": 41,
+          "text": "Finalmente, desde el 232 a.C., momento en que la dinastía Eácida se extinguió, y con ello la monarquía molosa, se formó el Koinon Epirota, que fue disuelto con la llegada de Roma a Grecia en el 167 a.C. 206, aunque posteriormente reaparecería."
+        },
+        {
+          "section_id": "sec_2",
+          "pdf_page": 73,
+          "thesis_page": 50,
+          "text": "Larsen opina que esto abrió un breve periodo de gobierno sin basileia en el que el soberano fue sustituido por un estratego con mando anual, o más probablemente por un grupo de tres, entre los cuales sobresaldría uno 272."
+        }
+      ],
+      "notes": "Multiparte en sec_2 combinando S2-06 (PDF 64) y S2-07 (PDF 73)."
+    },
+    {
+      "id": "Q08",
+      "in_domain": true,
+      "type": "multiparte",
+      "section_id": "sec_2",
+      "question": "¿Con qué islas y qué ciudad griega destacada mantuvo contactos comerciales el interior del Epiro según los hallazgos arqueológicos, y dónde se había refugiado Pirro antes de regresar con 12 años en el 307 a.C.?",
+      "reference_answer": "El interior del Epiro mantuvo contactos comerciales con las colonias costeras, las islas de Corfú, Corcira e Ítaca, y varias zonas de Grecia Central y Meridional, en especial Corinto. Por su parte, antes de regresar en el 307 a.C. tras el asesinato de Alcetas II y sus hijos, Pirro se había refugiado en la corte del rey ilirio Glaucias.",
+      "reference_passages": [
+        {
+          "section_id": "sec_2",
+          "pdf_page": 45,
+          "thesis_page": 22,
+          "text": "Añadiendo a esto los restos hallados en los yacimientos de Neochori, Grika, Pyrgos Ragiou y Mastilitsa, queda claro que hubo contactos comerciales entre el interior y las colonias asentadas a lo largo de la costa del Epiro, así como con las islas frente a ésta (Corfú, Corcira e Ítaca) y diferentes partes de Grecia Central y Meridional, en especial Corinto 78."
+        },
+        {
+          "section_id": "sec_2",
+          "pdf_page": 78,
+          "thesis_page": 55,
+          "text": "Unos años después, el asesinato de Alcetas II y sus hijos a manos de sus súbditos en el 307 a.C. supuso el regreso de Pirro, quien tenía por aquel entonces 12 años. Durante este tiempo se había refugiado en la corte del rey ilirio Glaucias 299."
+        }
+      ],
+      "notes": "Multiparte en sec_2 combinando S2-02 (PDF 45) y S2-08 (PDF 78)."
+    },
+    {
+      "id": "Q09",
+      "in_domain": true,
+      "type": "parafraseada",
+      "section_id": "sec_4",
+      "question": "¿Qué función identitaria cumplía que el oráculo de Dodona recomendara rendir culto al río Aqueloo frente a quienes visitaban el santuario?",
+      "reference_answer": "Al ser Aqueloo el río más importante del mundo helénico, realizar sacrificios en su honor servía para recordar o consolidar ante los peregrinos la condición de griegos de los habitantes de la región y, por extensión, de los epirotas.",
+      "reference_passages": [
+        {
+          "section_id": "sec_4",
+          "pdf_page": 232,
+          "thesis_page": 209,
+          "text": "Un sacrificio a Aqueloo, el río más importante en el mundo helénico, haría recordar o consolidar a los peregrinos la condición de “griegos” de los habitantes de esta región, y por extensión de los epirotas."
+        }
+      ],
+      "notes": "Parafraseada sobre S4-05 (papel helenizante/identitario de los sacrificios al río Aqueloo)."
+    },
+    {
+      "id": "Q10",
+      "in_domain": true,
+      "type": "parafraseada",
+      "section_id": "sec_4",
+      "question": "¿Qué beneficio psicológico o práctico obtenían los antiguos griegos al delegar decisiones importantes en las respuestas divinas?",
+      "reference_answer": "Recibir indicaciones externas de un dios permitía suavizar la carga de responsabilidad personal y reducir la inseguridad, reflejando además la profunda confianza de la sociedad griega en la fiabilidad de consultar a las divinidades.",
+      "reference_passages": [
+        {
+          "section_id": "sec_4",
+          "pdf_page": 239,
+          "thesis_page": 216,
+          "text": "¿En qué medida resultaba útil a una persona dejar esta cuestión en manos de un dios? En cierto modo, recibir indicaciones de terceros permite suavizar la carga de responsabilidad y reducir la inseguridad 1291, a la vez que demuestra la profunda convicción de la sociedad griega en la fiabilidad de consultar a los dioses."
+        }
+      ],
+      "notes": "Parafraseada sobre S4-06 (utilidad psicológica de la consulta oracular con muy bajo solapamiento léxico)."
+    },
+    {
+      "id": "Q11",
+      "in_domain": true,
+      "type": "parafraseada",
+      "section_id": "sec_4",
+      "question": "¿Qué papel alternativo propone J. Piccinini para las láminas escritas halladas en Dodona frente a la visión habitual de que servían para formular la consulta?",
+      "reference_answer": "J. Piccinini plantea que las tablillas oraculares no eran la pregunta que se entregaba al oráculo, sino un recuerdo o testimonio de dicho acto que los visitantes escribían y dejaban en el santuario tras consultar a Zeus Naios y Dione.",
+      "reference_passages": [
+        {
+          "section_id": "sec_4",
+          "pdf_page": 247,
+          "thesis_page": 224,
+          "text": "Una hipótesis planteada recientemente por J. Piccinini ofrece una interpretación diferente de la función y significado de las tablillas oraculares 1339: no como la pregunta a entregar al oráculo, sino como el recuerdo de dicho acto. Es decir, aquéllos que querían dejar testimonio de su paso por el santuario y la cuestión hecha a Zeus Naios y Dione, tendrían la opción de ponerla por escrito en las placas y dejarlas allí."
+        }
+      ],
+      "notes": "Parafraseada sobre S4-07 (hipótesis de J. Piccinini sobre las tablillas oraculares)."
+    },
+    {
+      "id": "Q12",
+      "in_domain": true,
+      "type": "entidades_cifras",
+      "section_id": "sec_4",
+      "question": "¿Cuántos peanes parece haber dedicado Píndaro (518-438 a.C.) a Dodona, cómo denomina en griego a los selos y qué vínculo político podría haber tenido con Molosia?",
+      "reference_answer": "Píndaro parece haber dedicado hasta cuatro peanes a Dodona; en uno fragmentario menciona a los selos como Ἐλλῶν, y se sugiere que posiblemente fue proxenos de la corte real molosa, lo que explicaría su conocimiento del santuario.",
+      "reference_passages": [
+        {
+          "section_id": "sec_4",
+          "pdf_page": 211,
+          "thesis_page": 188,
+          "text": "Primero Píndaro (518-438 a.C.), quien parece que dedicó hasta cuatro peanes a Dodona 1107. En uno de ellos, que ha perdurado en un estado muy fragmentario, menciona a los Ἐλλῶν, es decir, (s)elos 1108. El hecho de que el poeta lírico posiblemente fuera proxenos de la corte real molosa, que quizá controlaba ya en esa época Dodona 1109, implica que tendría pleno conocimiento del lugar."
+        }
+      ],
+      "notes": "Entidades, fecha y término griego (Ἐλλῶν) sobre S4-02."
+    },
+    {
+      "id": "Q13",
+      "in_domain": true,
+      "type": "entidades_cifras",
+      "section_id": "sec_4",
+      "question": "En el recuento de figurillas votivas de los siglos VIII, VI y comienzos del V a.C. halladas en Dodona, ¿cuántas piezas corresponden a cada cronología y cuántas se atribuyen a talleres laconios y corintios?",
+      "reference_answer": "Hay cuatro piezas del siglo VIII (en principio de manufactura local), al menos seis fechadas principalmente en el siglo VI y una de comienzos del siglo V; entre estas, dos parecen proceder de un taller laconio y tres de un taller corintio.",
+      "reference_passages": [
+        {
+          "section_id": "sec_4",
+          "pdf_page": 217,
+          "thesis_page": 194,
+          "text": "A las cuatro piezas del s. VIII, que en principio son de manufactura local, se suman al menos otras seis cuya cronología está fijada principalmente en el s. VI y una de comienzos del V. De éstas, dos parecen haber sido elaboradas en un taller laconio 1154, y tres en uno corintio 1155."
+        }
+      ],
+      "notes": "Cifras, siglos en números romanos y procedencias de talleres sobre S4-03."
+    },
+    {
+      "id": "Q14",
+      "in_domain": true,
+      "type": "entidades_cifras",
+      "section_id": "sec_4",
+      "question": "¿Dónde se ubicaba el altar de Zeus Naios y Dione en la Acrópolis de Atenas y entre qué dos divinidades aparece representada Dione en el frontón oriental del Partenón?",
+      "reference_answer": "El altar de Zeus Naios y Dione en la Acrópolis de Atenas se encontraba seguramente cerca del Erecteion, en la cara que daba al Hecatompedón. En el frontón oriental del Partenón, Dione está representada entre Leto y Afrodita.",
+      "reference_passages": [
+        {
+          "section_id": "sec_4",
+          "pdf_page": 274,
+          "thesis_page": 251,
+          "text": "En la misma Acrópolis de Atenas hubo un culto a Zeus Naios y Dione 1492, como atestigua la epigrafía 1493. El altar se encontraba seguramente cerca del Erecteion, en la cara que daba al Hecatompedón 1494. De hecho, en el frontón oriental del Partenón, Dione es representada entre Leto y Afrodita (recordemos, su hija según algunas tradiciones, especialmente en el Epiro) 1495."
+        }
+      ],
+      "notes": "Nombres propios de monumentos y divinidades sobre S4-12."
+    },
+    {
+      "id": "Q15",
+      "in_domain": true,
+      "type": "multiparte",
+      "section_id": "sec_4",
+      "question": "Sobre las ofrendas en Dodona: primero, ¿a qué diosa sostiene el autor que iban dirigidos especialmente los exvotos femeninos y con palomas además de Afrodita? Segundo, ¿quiénes dedicaron los tres trípodes con inscripción conocidos en el santuario?",
+      "reference_answer": "El autor sostiene que esas ofrendas estaban destinadas tanto a Afrodita como, especialmente, a Dione (la segunda deidad en importancia en Dodona). En cuanto a los trípodes con dedicatoria, los tres casos conocidos en Dodona pertenecen a dos rapsodos —Terpsiclés y Clearco— y a la polis de los lecoios (Λεχωΐων).",
+      "reference_passages": [
+        {
+          "section_id": "sec_4",
+          "pdf_page": 223,
+          "thesis_page": 200,
+          "text": "Este tipo de exvotos se asocia también con otras deidades femeninas, como ocurre por ejemplo en muchos santuarios de Hera 1197, sin pretender menospreciar la estrecha relación entre Afrodita y las palomas, que se constata en otros lugares de Grecia 1198. Desde mi punto de vista, estas ofrendas estaban destinadas a ambas diosas, especialmente a Dione, la segunda deidad en importancia en Dodona."
+        },
+        {
+          "section_id": "sec_4",
+          "pdf_page": 252,
+          "thesis_page": 229,
+          "text": "Efectivamente, en el capítulo de evidencias materiales de Dodona se ha detallado que hay tres casos conocidos en Dodona, dos de rapdsodos, Terpsiclés y Clearco 1358, y uno de la polis de los lecoios ( Λεχωΐων )."
+        }
+      ],
+      "notes": "Multiparte en sec_4 combinando S4-04 (PDF 223) y S4-08 (PDF 252)."
+    },
+    {
+      "id": "Q16",
+      "in_domain": true,
+      "type": "multiparte",
+      "section_id": "sec_4",
+      "question": "¿Qué conflictos internos en el ethnos moloso sugiere el uso del epíteto Areo en paralelo con Atenas y Orcómenos, y qué dos pruebas singulares (una ofrenda deportiva de plomo y un célebre artefacto) se relacionan con los juegos de las Naia?",
+      "reference_answer": "La utilización del epíteto Areo en contextos de sinecismos y tensión social y política (como en Atenas y Orcómenos) puede indicar el desarrollo de conflictos internos o stasis en el seno del ethnos moloso. En relación con las Naia, se documentan la dedicatoria de dos alteres de plomo con forma de jabalí (usados para el equilibrio en la prueba de salto) y una noticia relacionada con el Mecanismo de Anticitera.",
+      "reference_passages": [
+        {
+          "section_id": "sec_4",
+          "pdf_page": 256,
+          "thesis_page": 233,
+          "text": "Este dato, unido a la utilización del epíteto Areo en contexto de sinecismos y procesos de tensión social y política (Atenas y Orcómenos, ver dos notas más arriba), pueden ser los indicadores del desarrollo de conflictos en el seno del ethnos moloso"
+        },
+        {
+          "section_id": "sec_4",
+          "pdf_page": 265,
+          "thesis_page": 242,
+          "text": "Otra prueba es la dedicatoria de dos alteres de plomo, los instrumentos que se utilizaban en la prueba de salto para controlar el equilibrio, con forma de jabalí 1438. Por último, hace pocos años apareció de forma totalmente inesperada una noticia relacionada con el famoso Mecanismo de Anticitera."
+        }
+      ],
+      "notes": "Multiparte en sec_4 combinando S4-09 (PDF 256) y S4-10 (PDF 265)."
+    },
+    {
+      "id": "Q17",
+      "in_domain": true,
+      "type": "parafraseada",
+      "section_id": "sec_5",
+      "question": "¿Por qué el emplazamiento de Vaxia tenía relevancia estratégica pese a quedar alejado del eje viario más importante del territorio moloso?",
+      "reference_answer": "Aunque apartado de la ruta principal de Molosia, Vaxia estaba ligado a la vía que recorría el lado oriental de la llanura —con Kastritsa (posiblemente Tecmón) como centro destacado— hacia el corredor que daba acceso a Tesalia.",
+      "reference_passages": [
+        {
+          "section_id": "sec_5",
+          "pdf_page": 293,
+          "thesis_page": 270,
+          "text": "El cuarto santuario, Vaxia, se encontraba más aislado, apartado de la que posiblemente fue la principal ruta dentro de Molosia. Pero en realidad su situación estratégica no era marginal, sino que seguramente estaba vinculada a la ruta que transcurría por el lado oriental de la llanura, en la cual Kastritsa (Tecmón quizá) era uno de los principales centros, y que se dirigía hacia el corredor que daba acceso a Tesalia 1578."
+        }
+      ],
+      "notes": "Parafraseada sobre S5-03 (posición estratégica de Vaxia)."
+    },
+    {
+      "id": "Q18",
+      "in_domain": true,
+      "type": "parafraseada",
+      "section_id": "sec_5",
+      "question": "¿Qué motivo político y qué experiencia militar explicarían la posible implantación del culto a Afrodita Enéada en Ambracia?",
+      "reference_answer": "Dado que Pirro escogió Ambracia como capital, tendría sentido que promoviera un culto nuevo en la ciudad, y el de Afrodita Enéada encaja porque el monarca lo había conocido durante su campaña en Italia.",
+      "reference_passages": [
+        {
+          "section_id": "sec_5",
+          "pdf_page": 318,
+          "thesis_page": 295,
+          "text": "El periodo de Pirro podría encajar, pues tiene sentido que dado que el monarca eligió esta ciudad como capital, promoviera la introducción de un culto nuevo; el culto a Afrodita Enéada, conocido durante a su campaña en Italia, podría haber sido una buena opción."
+        }
+      ],
+      "notes": "Parafraseada sobre S5-07 (introducción del culto a Afrodita Enéada bajo Pirro)."
+    },
+    {
+      "id": "Q19",
+      "in_domain": true,
+      "type": "parafraseada",
+      "section_id": "sec_5",
+      "question": "¿Cómo explica el autor el origen del imaginario literario del descenso al inframundo en el entorno del Aqueronte sin necesidad de un templo edificado?",
+      "reference_answer": "Sugiere que pudo tratarse de un espacio sagrado natural, tal vez una cueva sin estructuras cultuales construidas, y que el paisaje lacustre junto a la desembocadura del río ayudó a crear el entorno simbólico y misterioso reflejado en la literatura.",
+      "reference_passages": [
+        {
+          "section_id": "sec_5",
+          "pdf_page": 335,
+          "thesis_page": 312,
+          "text": "Sugiero que pueda tratarse por tanto de un espacio sagrado en la naturaleza, tal vez una cueva, usada para tal fin sin llegar a construir estructuras cultuales. Las características de la zona, un entorno lacustre con la desembocadura de un río, habrían ayudado a elaborar el paisaje simbólico que vemos en la literatura, cargado de elementos misteriosos en los que la naturaleza jugaba un papel clave."
+        }
+      ],
+      "notes": "Parafraseada sobre S5-10 (hipótesis del espacio sagrado natural en el Aqueronte)."
+    },
+    {
+      "id": "Q20",
+      "in_domain": true,
+      "type": "entidades_cifras",
+      "section_id": "sec_5",
+      "question": "¿Qué materiales arqueológicos (incluyendo periodos y tipología micénica) descubrieron las campañas dirigidas por Dacaris en 1948 y 1949?",
+      "reference_answer": "Las campañas dirigidas por Dacaris en 1948 y 1949 sacaron a la luz sobre todo fragmentos de cerámica del Neolítico y de la Edad del Bronce, algunas hachas dobles prehistóricas y una espada corta micénica del tipo Fii.",
+      "reference_passages": [
+        {
+          "section_id": "sec_5",
+          "pdf_page": 309,
+          "thesis_page": 286,
+          "text": "en las campañas que dirigió Dacaris en 1948 y 1949 se descubrieron más materiales, sobre todo fragmentos de cerámica, de la Edad del Bronce y también del Neolítico 1684, así como algunas hachas dobles prehistóricas 1685 y una espada corta micénica del tipo Fii 1686."
+        }
+      ],
+      "notes": "Fechas exactas, arqueólogo y código tipológico (tipo Fii) sobre S5-06."
+    },
+    {
+      "id": "Q21",
+      "in_domain": true,
+      "type": "entidades_cifras",
+      "section_id": "sec_5",
+      "question": "¿Qué leyendas griegas y qué motivos iconográficos aparecen en las monedas de Ambracia fechadas entre el 480 y el 430 a.C.?",
+      "reference_answer": "Las monedas de Ambracia fechadas en torno al 480 y el 430 portan las leyendas ΑΜΠΡΑΚΙΟΤΑΝ, ΑΜΠΡΑΚΙΩΤΑΝ o ΑΜΒΡΑΚΙΩΤΑΝ; el tipo más frecuente es Zeus Ceraunio, seguido de cerca por el grifo y, en menor medida, el obelisco y Apolo Actios.",
+      "reference_passages": [
+        {
+          "section_id": "sec_5",
+          "pdf_page": 320,
+          "thesis_page": 297,
+          "text": "Se conocen monedas fechadas en torno al 480 y al 430 que portan la leyenda ΑΜΠΡΑΚΙΟΤΑΝ, ΑΜΠΡΑΚΙΩΤΑΝ o ΑΜΒΡΑΚΙΩΤΑΝ. Tenían una notable variedad de tipos. La más frecuente es Zeus Ceraunio 1780, seguida de cerca por el grifo, y en menor medida el obelisco y Apolo Actios 1781."
+        }
+      ],
+      "notes": "Numismática con fechas y leyendas en griego mayúsculo sobre S5-08."
+    },
+    {
+      "id": "Q22",
+      "in_domain": true,
+      "type": "entidades_cifras",
+      "section_id": "sec_5",
+      "question": "¿Qué registra el epígrafe SEG XV, 384 (370-368 a.C., reinado de Neoptólemo I), cómo se llamaban los oficiales molosos presentes y qué tres niveles étnicos identifican a Androcades?",
+      "reference_answer": "SEG XV, 384 (370-368 a.C., reinado de Neoptólemo I) registra una manumisión. Los oficiales del estado moloso presentes eran los demiurgos, y los tres niveles étnicos de Androcades eran moloso, artán y eurimeneo (en referencia a la ciudad de Eurimenas).",
+      "reference_passages": [
+        {
+          "section_id": "sec_5",
+          "pdf_page": 343,
+          "thesis_page": 320,
+          "text": "SEG XV, 384, uno de los documentos más antiguos relativos al reino de Molosia (370-368 a.C., en tiempos de Neoptólemo I), que registra una manumisión. Entre los oficiales del estado moloso presentes en el evento, conocidos como demiurgos 1927, se encuentra “Androcades, artán, de los eurimeneos”. Los tres niveles étnicos de esta persona, por tanto, eran moloso, artán y eurimeneo, refiriéndose este último a la ciudad de Eurimenas."
+        }
+      ],
+      "notes": "Sigla epigráfica (SEG XV, 384), fechas exactas y nombres propios sobre S5-12."
+    },
+    {
+      "id": "Q23",
+      "in_domain": true,
+      "type": "multiparte",
+      "section_id": "sec_5",
+      "question": "Respecto a las vías de acceso hacia Dodona: por el oeste, ¿qué puerto en la desembocadura del Aqueronte recibía a los peregrinos y qué yacimiento y templo interpretado por Dacaris hay cerca? Por otro lado, ¿qué cordillera cruzaba la ruta terrestre entre Apolonia y la meseta de Ioánina que usaron las tropas corintias?",
+      "reference_answer": "Por el oeste el punto más propicio era el Glykis Limen (desembocadura del Aqueronte), donde está el yacimiento de Éfira y cerca el complejo interpretado por Dacaris como el Nekyomanteion de Hades y Perséfone. La ruta terrestre desde Apolonia hacia la meseta de Ioánina y Dodona, usada por las tropas corintias cuando estaban enfrentadas a Corcira, atravesaba los montes Acroceraunios.",
+      "reference_passages": [
+        {
+          "section_id": "sec_5",
+          "pdf_page": 288,
+          "thesis_page": 265,
+          "text": "El Glykis Limen, es decir, la desembocadura del Aqueronte 1553. Allí se encuentra el yacimiento de Éfira, mencionado ya por sus niveles micénicos 1554. Cerca está también el complejo que fue interpretado por Dacaris como el famoso templo de Nekyomanteion, donde se veneraba a Hades y Perséfone y que se creía era una puerta al Inframundo, aunque hoy en día este razonamiento no es defendido por todos (Figs. 200-204) 1555."
+        },
+        {
+          "section_id": "sec_5",
+          "pdf_page": 340,
+          "thesis_page": 317,
+          "text": "El principal motivo es su papel como centro de partida de la ruta que, atravesando los montes Acroceraunios, llegaba a la meseta de Ioánina y al santuario epirota. Ese mismo itinerario que tuvieron que seguir en las tropas corintias cuando, estando enfrentadas a Corcira, tenían que llegar a Apolonia pero no podían hacerlo por mar."
+        }
+      ],
+      "notes": "Multiparte en sec_5 combinando S5-02 (PDF 288) y S5-11 (PDF 340)."
+    },
+    {
+      "id": "Q24",
+      "in_domain": true,
+      "type": "multiparte",
+      "section_id": "sec_5",
+      "question": "Sobre los santuarios de Rodotopi y Vaxia: ¿qué dos ethne molosos firmaron el tratado de proxenía documentado epigráficamente en Rodotopi, y cuál fue el periodo principal de actividad cronológica de Rodotopi frente al de Vaxia?",
+      "reference_answer": "El tratado de proxenía se oficializó entre los ethne molosos de los aterargos y los pergamios. Cronológicamente, Rodotopi estuvo activo desde el siglo IV hasta la época romana, mientras que Vaxia se desarrolló principalmente entre los siglos V y II a.C.",
+      "reference_passages": [
+        {
+          "section_id": "sec_5",
+          "pdf_page": 301,
+          "thesis_page": 278,
+          "text": "En uno, ya mencionado en el primer capítulo 1634, se hizo oficial el tratado de proxenía entre los ethne de los aterargos y los pergamios, ambos molosos. El segundo tiene como protagonistas a los “Epirotas” ([ τὸ κοινὸν τῶν] Ἀπειρωτῶν)1635."
+        },
+        {
+          "section_id": "sec_5",
+          "pdf_page": 304,
+          "thesis_page": 281,
+          "text": "Cronológicamente, Rodotopi estuvo activo desde el s. IV hasta la época romana, mientras que en principio Vaxia se desarrolló principalmente entre los s. V y II a.C., aunque hay restos más antiguos, pero no las figurillas de terracota, que son las que permiten identificar el tipo de culto."
+        }
+      ],
+      "notes": "Multiparte en sec_5 combinando S5-04 (PDF 301) y S5-05 (PDF 304)."
+    },
+    {
+      "id": "Q25",
+      "in_domain": false,
+      "type": "fuera_dominio",
+      "section_id": null,
+      "question": "¿Cuál es la diferencia principal entre una lista y una tupla en el lenguaje de programación Python?",
+      "reference_answer": "La diferencia principal es que las listas en Python son mutables (se pueden modificar, añadir o eliminar elementos tras su creación), mientras que las tuplas son inmutables.",
+      "reference_passages": [],
+      "notes": "Nivel 1 — Fuera de dominio pura (informática/programación); en Fase 3 el agente debe responder directamente sin buscar."
+    },
+    {
+      "id": "Q26",
+      "in_domain": false,
+      "type": "fuera_dominio",
+      "section_id": null,
+      "question": "¿En qué consiste la fotosíntesis oxigénica en las plantas y qué gas libera a la atmósfera?",
+      "reference_answer": "Es el proceso bioquímico mediante el cual las plantas transforman la energía de la luz solar, el agua y el dióxido de carbono en azúcares (glucosa) y libera oxígeno (O2) a la atmósfera.",
+      "reference_passages": [],
+      "notes": "Nivel 1 — Fuera de dominio pura (biología); sin relación con el corpus del Epiro."
+    },
+    {
+      "id": "Q27",
+      "in_domain": false,
+      "type": "fuera_dominio",
+      "section_id": null,
+      "question": "¿Qué establecen las tres leyes de Kepler sobre el movimiento de los planetas alrededor del Sol?",
+      "reference_answer": "La primera ley establece que los planetas describen órbitas elípticas con el Sol en uno de los focos; la segunda, que el radio vector barre áreas iguales en tiempos iguales; y la tercera, que el cuadrado del periodo orbital es proporcional al cubo del semieje mayor de la órbita.",
+      "reference_passages": [],
+      "notes": "Nivel 1 — Fuera de dominio pura (astronomía/física)."
+    },
+    {
+      "id": "Q28",
+      "in_domain": false,
+      "type": "fuera_dominio",
+      "section_id": null,
+      "question": "¿Qué civilización precolombina construyó la ciudadela de Machu Picchu y en qué país actual se encuentra?",
+      "reference_answer": "La ciudadela de Machu Picchu fue construida por el Imperio inca en el siglo XV y se encuentra en el actual Perú.",
+      "reference_passages": [],
+      "notes": "Nivel 2 — Ambigüedad disciplinar (arqueología/historia precolombina ajena al mundo griego y al Epiro)."
+    },
+    {
+      "id": "Q29",
+      "in_domain": false,
+      "type": "fuera_dominio",
+      "section_id": null,
+      "question": "¿En qué año ingresó la Grecia moderna en la Comunidad Económica Europea (actual Unión Europea) y qué moneda sustituyó al dracma en 2001?",
+      "reference_answer": "Grecia ingresó en la Comunidad Económica Europea en 1981 y sustituyó el dracma por el euro en 2001 (con puesta en circulación física en 2002).",
+      "reference_passages": [],
+      "notes": "Nivel 2 — Ambigüedad geográfica/léxica (menciona Grecia y dracma, pero historia contemporánea ajena a la tesis de historia antigua)."
+    },
+    {
+      "id": "Q30",
+      "in_domain": false,
+      "type": "fuera_dominio",
+      "section_id": null,
+      "question": "¿Qué hallazgos arqueológicos concretos se publicaron en la campaña de excavaciones de Dodona del año 2025?",
+      "reference_answer": "No consta en la documentación disponible: la tesis doctoral utilizada como fuente fue publicada en 2017, por lo que no incluye campañas ni hallazgos de 2025; el asistente debe indicar que no dispone de esa información sin inventarla.",
+      "reference_passages": [],
+      "notes": "Nivel 3 — Frontera temporal / prueba anti-alucinación y falsa similitud alta (mismo tema Dodona, pero posterior a la fecha de la tesis, 2017)."
+    }
+  ]
+}

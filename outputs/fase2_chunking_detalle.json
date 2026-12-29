@@ -1,0 +1,2684 @@
+{
+  "fixed_1000_100": {
+    "top_k": 5,
+    "in_domain_count": 24,
+    "strict_hits": 13,
+    "tolerant_hits": 18,
+    "recall_strict": 0.5417,
+    "recall_tolerant": 0.75,
+    "split_recovered_questions": 5,
+    "avg_latency_ms": 131.11,
+    "by_type": {
+      "parafraseada": {
+        "n": 9,
+        "strict_hits": 5,
+        "tolerant_hits": 8,
+        "recall_strict": 0.5556,
+        "recall_tolerant": 0.8889
+      },
+      "entidades_cifras": {
+        "n": 9,
+        "strict_hits": 8,
+        "tolerant_hits": 9,
+        "recall_strict": 0.8889,
+        "recall_tolerant": 1.0
+      },
+      "multiparte": {
+        "n": 6,
+        "strict_hits": 0,
+        "tolerant_hits": 1,
+        "recall_strict": 0.0,
+        "recall_tolerant": 0.1667
+      }
+    },
+    "by_section": {
+      "sec_2": {
+        "n": 8,
+        "strict_hits": 5,
+        "tolerant_hits": 6,
+        "recall_strict": 0.625,
+        "recall_tolerant": 0.75
+      },
+      "sec_4": {
+        "n": 8,
+        "strict_hits": 3,
+        "tolerant_hits": 5,
+        "recall_strict": 0.375,
+        "recall_tolerant": 0.625
+      },
+      "sec_5": {
+        "n": 8,
+        "strict_hits": 5,
+        "tolerant_hits": 7,
+        "recall_strict": 0.625,
+        "recall_tolerant": 0.875
+      }
+    },
+    "per_question": [
+      {
+        "id": "Q01",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_2",
+        "latency_ms": 327.05,
+        "top1_score": 0.6726,
+        "mean_topk_score": 0.6433,
+        "retrieved_pages": [
+          68,
+          61,
+          61,
+          51,
+          99
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 4,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_2",
+        "latency_ms": 161.98,
+        "top1_score": 0.6945,
+        "mean_topk_score": 0.6646,
+        "retrieved_pages": [
+          49,
+          61,
+          62,
+          49,
+          49
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 3,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_2",
+        "latency_ms": 90.95,
+        "top1_score": 0.6138,
+        "mean_topk_score": 0.5787,
+        "retrieved_pages": [
+          94,
+          94,
+          67,
+          57,
+          99
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_2",
+        "latency_ms": 114.29,
+        "top1_score": 0.755,
+        "mean_topk_score": 0.687,
+        "retrieved_pages": [
+          53,
+          232,
+          42,
+          42,
+          43
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_2",
+        "latency_ms": 162.02,
+        "top1_score": 0.7253,
+        "mean_topk_score": 0.604,
+        "retrieved_pages": [
+          86,
+          86,
+          85,
+          85,
+          88
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_2",
+        "latency_ms": 158.55,
+        "top1_score": 0.8462,
+        "mean_topk_score": 0.6618,
+        "retrieved_pages": [
+          97,
+          97,
+          96,
+          347,
+          85
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_2",
+        "latency_ms": 161.73,
+        "top1_score": 0.7319,
+        "mean_topk_score": 0.6675,
+        "retrieved_pages": [
+          64,
+          101,
+          89,
+          75,
+          91
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_2",
+        "latency_ms": 118.45,
+        "top1_score": 0.7205,
+        "mean_topk_score": 0.6869,
+        "retrieved_pages": [
+          85,
+          43,
+          87,
+          42,
+          45
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 5,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_4",
+        "latency_ms": 149.64,
+        "top1_score": 0.7991,
+        "mean_topk_score": 0.7388,
+        "retrieved_pages": [
+          232,
+          273,
+          232,
+          273,
+          261
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.6286,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_4",
+        "latency_ms": 125.43,
+        "top1_score": 0.7199,
+        "mean_topk_score": 0.6316,
+        "retrieved_pages": [
+          239,
+          239,
+          248,
+          245,
+          249
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_4",
+        "latency_ms": 131.33,
+        "top1_score": 0.6588,
+        "mean_topk_score": 0.6107,
+        "retrieved_pages": [
+          247,
+          244,
+          244,
+          241,
+          248
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 0.9296,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_4",
+        "latency_ms": 162.07,
+        "top1_score": 0.7365,
+        "mean_topk_score": 0.6937,
+        "retrieved_pages": [
+          211,
+          233,
+          76,
+          233,
+          55
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q13",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_4",
+        "latency_ms": 344.83,
+        "top1_score": 0.6273,
+        "mean_topk_score": 0.6024,
+        "retrieved_pages": [
+          217,
+          225,
+          233,
+          276,
+          230
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q14",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_4",
+        "latency_ms": 162.61,
+        "top1_score": 0.6681,
+        "mean_topk_score": 0.6646,
+        "retrieved_pages": [
+          274,
+          222,
+          277,
+          274,
+          238
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q15",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_4",
+        "latency_ms": 145.77,
+        "top1_score": 0.7713,
+        "mean_topk_score": 0.7586,
+        "retrieved_pages": [
+          238,
+          226,
+          223,
+          221,
+          221
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 0.9206,
+            "matched_rank": 3,
+            "split_recovered": true
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q16",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_4",
+        "latency_ms": 89.86,
+        "top1_score": 0.6388,
+        "mean_topk_score": 0.6192,
+        "retrieved_pages": [
+          267,
+          265,
+          264,
+          343,
+          266
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.3333,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q17",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_5",
+        "latency_ms": 85.11,
+        "top1_score": 0.5458,
+        "mean_topk_score": 0.5191,
+        "retrieved_pages": [
+          304,
+          303,
+          291,
+          293,
+          312
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 4,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q18",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_5",
+        "latency_ms": 85.57,
+        "top1_score": 0.7721,
+        "mean_topk_score": 0.7083,
+        "retrieved_pages": [
+          317,
+          317,
+          318,
+          226,
+          230
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 3,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q19",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_5",
+        "latency_ms": 85.65,
+        "top1_score": 0.6834,
+        "mean_topk_score": 0.6057,
+        "retrieved_pages": [
+          335,
+          335,
+          330,
+          334,
+          331
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 2,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q20",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_5",
+        "latency_ms": 92.53,
+        "top1_score": 0.5908,
+        "mean_topk_score": 0.5561,
+        "retrieved_pages": [
+          309,
+          333,
+          305,
+          346,
+          41
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q21",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_5",
+        "latency_ms": 94.03,
+        "top1_score": 0.8184,
+        "mean_topk_score": 0.683,
+        "retrieved_pages": [
+          320,
+          320,
+          322,
+          317,
+          319
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q22",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_5",
+        "latency_ms": 85.93,
+        "top1_score": 0.6645,
+        "mean_topk_score": 0.6232,
+        "retrieved_pages": [
+          343,
+          66,
+          66,
+          74,
+          58
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 0.8857,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q23",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_5",
+        "latency_ms": 85.32,
+        "top1_score": 0.7037,
+        "mean_topk_score": 0.6913,
+        "retrieved_pages": [
+          43,
+          289,
+          340,
+          284,
+          288
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 0.8169,
+            "matched_rank": 5,
+            "split_recovered": true
+          },
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 0.9091,
+            "matched_rank": 3,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q24",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_5",
+        "latency_ms": 82.06,
+        "top1_score": 0.5942,
+        "mean_topk_score": 0.5341,
+        "retrieved_pages": [
+          304,
+          302,
+          299,
+          302,
+          304
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q25",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 215.17,
+        "top1_score": 0.2309,
+        "mean_topk_score": 0.1941,
+        "retrieved_pages": [
+          61,
+          52,
+          62,
+          50,
+          249
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q26",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 86.8,
+        "top1_score": 0.2631,
+        "mean_topk_score": 0.1885,
+        "retrieved_pages": [
+          241,
+          249,
+          241,
+          244,
+          241
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q27",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 82.04,
+        "top1_score": 0.2718,
+        "mean_topk_score": 0.2546,
+        "retrieved_pages": [
+          291,
+          240,
+          240,
+          76,
+          75
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q28",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 83.9,
+        "top1_score": 0.4097,
+        "mean_topk_score": 0.3857,
+        "retrieved_pages": [
+          309,
+          307,
+          307,
+          40,
+          309
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q29",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 79.83,
+        "top1_score": 0.4863,
+        "mean_topk_score": 0.462,
+        "retrieved_pages": [
+          64,
+          320,
+          320,
+          79,
+          222
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q30",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 82.77,
+        "top1_score": 0.6133,
+        "mean_topk_score": 0.6005,
+        "retrieved_pages": [
+          314,
+          241,
+          253,
+          346,
+          100
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      }
+    ],
+    "index_seconds": 22.37,
+    "num_chunks": 696
+  },
+  "recursive_600_100": {
+    "top_k": 5,
+    "in_domain_count": 24,
+    "strict_hits": 9,
+    "tolerant_hits": 16,
+    "recall_strict": 0.375,
+    "recall_tolerant": 0.6667,
+    "split_recovered_questions": 7,
+    "avg_latency_ms": 136.64,
+    "by_type": {
+      "parafraseada": {
+        "n": 9,
+        "strict_hits": 4,
+        "tolerant_hits": 6,
+        "recall_strict": 0.4444,
+        "recall_tolerant": 0.6667
+      },
+      "entidades_cifras": {
+        "n": 9,
+        "strict_hits": 5,
+        "tolerant_hits": 9,
+        "recall_strict": 0.5556,
+        "recall_tolerant": 1.0
+      },
+      "multiparte": {
+        "n": 6,
+        "strict_hits": 0,
+        "tolerant_hits": 1,
+        "recall_strict": 0.0,
+        "recall_tolerant": 0.1667
+      }
+    },
+    "by_section": {
+      "sec_2": {
+        "n": 8,
+        "strict_hits": 5,
+        "tolerant_hits": 5,
+        "recall_strict": 0.625,
+        "recall_tolerant": 0.625
+      },
+      "sec_4": {
+        "n": 8,
+        "strict_hits": 2,
+        "tolerant_hits": 5,
+        "recall_strict": 0.25,
+        "recall_tolerant": 0.625
+      },
+      "sec_5": {
+        "n": 8,
+        "strict_hits": 2,
+        "tolerant_hits": 6,
+        "recall_strict": 0.25,
+        "recall_tolerant": 0.75
+      }
+    },
+    "per_question": [
+      {
+        "id": "Q01",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_2",
+        "latency_ms": 96.53,
+        "top1_score": 0.7358,
+        "mean_topk_score": 0.6621,
+        "retrieved_pages": [
+          98,
+          294,
+          101,
+          51,
+          50
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 4,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_2",
+        "latency_ms": 164.99,
+        "top1_score": 0.6911,
+        "mean_topk_score": 0.6478,
+        "retrieved_pages": [
+          49,
+          62,
+          99,
+          54,
+          61
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.5714,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_2",
+        "latency_ms": 164.48,
+        "top1_score": 0.7053,
+        "mean_topk_score": 0.5931,
+        "retrieved_pages": [
+          94,
+          100,
+          63,
+          79,
+          90
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_2",
+        "latency_ms": 167.94,
+        "top1_score": 0.853,
+        "mean_topk_score": 0.6996,
+        "retrieved_pages": [
+          53,
+          42,
+          60,
+          42,
+          256
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_2",
+        "latency_ms": 163.69,
+        "top1_score": 0.7495,
+        "mean_topk_score": 0.6347,
+        "retrieved_pages": [
+          86,
+          86,
+          86,
+          79,
+          85
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_2",
+        "latency_ms": 150.85,
+        "top1_score": 0.7955,
+        "mean_topk_score": 0.6633,
+        "retrieved_pages": [
+          97,
+          96,
+          347,
+          256,
+          97
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_2",
+        "latency_ms": 166.77,
+        "top1_score": 0.7295,
+        "mean_topk_score": 0.6725,
+        "retrieved_pages": [
+          64,
+          63,
+          91,
+          101,
+          89
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_2",
+        "latency_ms": 164.27,
+        "top1_score": 0.6716,
+        "mean_topk_score": 0.6597,
+        "retrieved_pages": [
+          45,
+          283,
+          85,
+          42,
+          45
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 5,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_4",
+        "latency_ms": 146.86,
+        "top1_score": 0.7825,
+        "mean_topk_score": 0.7222,
+        "retrieved_pages": [
+          273,
+          232,
+          273,
+          232,
+          232
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.6,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_4",
+        "latency_ms": 93.76,
+        "top1_score": 0.7193,
+        "mean_topk_score": 0.653,
+        "retrieved_pages": [
+          239,
+          248,
+          239,
+          249,
+          240
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_4",
+        "latency_ms": 144.79,
+        "top1_score": 0.6885,
+        "mean_topk_score": 0.6132,
+        "retrieved_pages": [
+          247,
+          244,
+          262,
+          253,
+          240
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_4",
+        "latency_ms": 161.77,
+        "top1_score": 0.8093,
+        "mean_topk_score": 0.7193,
+        "retrieved_pages": [
+          211,
+          70,
+          262,
+          211,
+          76
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q13",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_4",
+        "latency_ms": 158.79,
+        "top1_score": 0.713,
+        "mean_topk_score": 0.6432,
+        "retrieved_pages": [
+          217,
+          217,
+          225,
+          217,
+          276
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q14",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_4",
+        "latency_ms": 170.55,
+        "top1_score": 0.8848,
+        "mean_topk_score": 0.7082,
+        "retrieved_pages": [
+          274,
+          274,
+          238,
+          222,
+          220
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q15",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_4",
+        "latency_ms": 160.38,
+        "top1_score": 0.8366,
+        "mean_topk_score": 0.7523,
+        "retrieved_pages": [
+          223,
+          221,
+          223,
+          238,
+          221
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q16",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_4",
+        "latency_ms": 156.04,
+        "top1_score": 0.7132,
+        "mean_topk_score": 0.6357,
+        "retrieved_pages": [
+          256,
+          267,
+          264,
+          233,
+          233
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q17",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_5",
+        "latency_ms": 127.94,
+        "top1_score": 0.7216,
+        "mean_topk_score": 0.5657,
+        "retrieved_pages": [
+          293,
+          303,
+          344,
+          290,
+          311
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q18",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_5",
+        "latency_ms": 156.07,
+        "top1_score": 0.7687,
+        "mean_topk_score": 0.7091,
+        "retrieved_pages": [
+          317,
+          318,
+          317,
+          226,
+          238
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 2,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q19",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_5",
+        "latency_ms": 166.71,
+        "top1_score": 0.6567,
+        "mean_topk_score": 0.5844,
+        "retrieved_pages": [
+          335,
+          331,
+          334,
+          332,
+          216
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.303,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q20",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_5",
+        "latency_ms": 172.5,
+        "top1_score": 0.6779,
+        "mean_topk_score": 0.5677,
+        "retrieved_pages": [
+          309,
+          303,
+          331,
+          98,
+          328
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q21",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_5",
+        "latency_ms": 176.38,
+        "top1_score": 0.7907,
+        "mean_topk_score": 0.7149,
+        "retrieved_pages": [
+          320,
+          320,
+          320,
+          320,
+          318
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q22",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_5",
+        "latency_ms": 174.1,
+        "top1_score": 0.7428,
+        "mean_topk_score": 0.6216,
+        "retrieved_pages": [
+          343,
+          74,
+          76,
+          60,
+          84
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": true
+          }
+        ]
+      },
+      {
+        "id": "Q23",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_5",
+        "latency_ms": 95.43,
+        "top1_score": 0.7548,
+        "mean_topk_score": 0.6898,
+        "retrieved_pages": [
+          340,
+          337,
+          343,
+          289,
+          284
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          },
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q24",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_5",
+        "latency_ms": 88.64,
+        "top1_score": 0.7262,
+        "mean_topk_score": 0.5808,
+        "retrieved_pages": [
+          304,
+          302,
+          301,
+          47,
+          76
+        ],
+        "strict_hit": false,
+        "tolerant_hit": true,
+        "any_split_recovered": true,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 3,
+            "split_recovered": true
+          },
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q25",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 80.95,
+        "top1_score": 0.2253,
+        "mean_topk_score": 0.2136,
+        "retrieved_pages": [
+          61,
+          53,
+          61,
+          79,
+          61
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q26",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 85.54,
+        "top1_score": 0.2711,
+        "mean_topk_score": 0.2146,
+        "retrieved_pages": [
+          241,
+          249,
+          244,
+          70,
+          241
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q27",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 88.6,
+        "top1_score": 0.266,
+        "mean_topk_score": 0.2573,
+        "retrieved_pages": [
+          240,
+          240,
+          242,
+          67,
+          44
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q28",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 83.12,
+        "top1_score": 0.4212,
+        "mean_topk_score": 0.3993,
+        "retrieved_pages": [
+          307,
+          308,
+          307,
+          328,
+          59
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q29",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 85.88,
+        "top1_score": 0.5013,
+        "mean_topk_score": 0.4727,
+        "retrieved_pages": [
+          64,
+          336,
+          277,
+          320,
+          222
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q30",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 84.81,
+        "top1_score": 0.6359,
+        "mean_topk_score": 0.6229,
+        "retrieved_pages": [
+          217,
+          241,
+          96,
+          39,
+          100
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      }
+    ],
+    "index_seconds": 24.24,
+    "num_chunks": 1488
+  },
+  "recursive_1200_200": {
+    "top_k": 5,
+    "in_domain_count": 24,
+    "strict_hits": 18,
+    "tolerant_hits": 18,
+    "recall_strict": 0.75,
+    "recall_tolerant": 0.75,
+    "split_recovered_questions": 0,
+    "avg_latency_ms": 116.07,
+    "by_type": {
+      "parafraseada": {
+        "n": 9,
+        "strict_hits": 8,
+        "tolerant_hits": 8,
+        "recall_strict": 0.8889,
+        "recall_tolerant": 0.8889
+      },
+      "entidades_cifras": {
+        "n": 9,
+        "strict_hits": 9,
+        "tolerant_hits": 9,
+        "recall_strict": 1.0,
+        "recall_tolerant": 1.0
+      },
+      "multiparte": {
+        "n": 6,
+        "strict_hits": 1,
+        "tolerant_hits": 1,
+        "recall_strict": 0.1667,
+        "recall_tolerant": 0.1667
+      }
+    },
+    "by_section": {
+      "sec_2": {
+        "n": 8,
+        "strict_hits": 5,
+        "tolerant_hits": 5,
+        "recall_strict": 0.625,
+        "recall_tolerant": 0.625
+      },
+      "sec_4": {
+        "n": 8,
+        "strict_hits": 6,
+        "tolerant_hits": 6,
+        "recall_strict": 0.75,
+        "recall_tolerant": 0.75
+      },
+      "sec_5": {
+        "n": 8,
+        "strict_hits": 7,
+        "tolerant_hits": 7,
+        "recall_strict": 0.875,
+        "recall_tolerant": 0.875
+      }
+    },
+    "per_question": [
+      {
+        "id": "Q01",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_2",
+        "latency_ms": 63.44,
+        "top1_score": 0.7171,
+        "mean_topk_score": 0.6646,
+        "retrieved_pages": [
+          98,
+          294,
+          61,
+          100,
+          99
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_2",
+        "latency_ms": 83.69,
+        "top1_score": 0.7231,
+        "mean_topk_score": 0.6647,
+        "retrieved_pages": [
+          49,
+          49,
+          62,
+          54,
+          99
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 3,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_2",
+        "latency_ms": 84.16,
+        "top1_score": 0.7053,
+        "mean_topk_score": 0.5956,
+        "retrieved_pages": [
+          94,
+          100,
+          99,
+          98,
+          93
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_2",
+        "latency_ms": 87.9,
+        "top1_score": 0.8178,
+        "mean_topk_score": 0.6964,
+        "retrieved_pages": [
+          53,
+          42,
+          42,
+          60,
+          76
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_2",
+        "latency_ms": 86.45,
+        "top1_score": 0.782,
+        "mean_topk_score": 0.6065,
+        "retrieved_pages": [
+          86,
+          79,
+          85,
+          80,
+          87
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_2",
+        "latency_ms": 90.23,
+        "top1_score": 0.8353,
+        "mean_topk_score": 0.6631,
+        "retrieved_pages": [
+          97,
+          96,
+          347,
+          101,
+          85
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_2",
+        "latency_ms": 93.81,
+        "top1_score": 0.6833,
+        "mean_topk_score": 0.6663,
+        "retrieved_pages": [
+          89,
+          101,
+          91,
+          100,
+          64
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 5,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_2",
+        "latency_ms": 88.03,
+        "top1_score": 0.7209,
+        "mean_topk_score": 0.6774,
+        "retrieved_pages": [
+          85,
+          42,
+          45,
+          86,
+          78
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.2951,
+            "matched_rank": null,
+            "split_recovered": false
+          },
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 5,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_4",
+        "latency_ms": 87.82,
+        "top1_score": 0.791,
+        "mean_topk_score": 0.7366,
+        "retrieved_pages": [
+          273,
+          232,
+          273,
+          232,
+          233
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 4,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_4",
+        "latency_ms": 86.72,
+        "top1_score": 0.7413,
+        "mean_topk_score": 0.6065,
+        "retrieved_pages": [
+          239,
+          248,
+          240,
+          249,
+          239
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_4",
+        "latency_ms": 100.06,
+        "top1_score": 0.6819,
+        "mean_topk_score": 0.6164,
+        "retrieved_pages": [
+          247,
+          244,
+          241,
+          244,
+          262
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_4",
+        "latency_ms": 88.36,
+        "top1_score": 0.7379,
+        "mean_topk_score": 0.6895,
+        "retrieved_pages": [
+          211,
+          262,
+          76,
+          233,
+          55
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q13",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_4",
+        "latency_ms": 84.73,
+        "top1_score": 0.7451,
+        "mean_topk_score": 0.6519,
+        "retrieved_pages": [
+          217,
+          276,
+          225,
+          222,
+          217
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q14",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_4",
+        "latency_ms": 85.07,
+        "top1_score": 0.8086,
+        "mean_topk_score": 0.6994,
+        "retrieved_pages": [
+          274,
+          220,
+          222,
+          238,
+          345
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q15",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_4",
+        "latency_ms": 86.33,
+        "top1_score": 0.8042,
+        "mean_topk_score": 0.7689,
+        "retrieved_pages": [
+          223,
+          226,
+          221,
+          238,
+          225
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q16",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_4",
+        "latency_ms": 136.83,
+        "top1_score": 0.6617,
+        "mean_topk_score": 0.629,
+        "retrieved_pages": [
+          256,
+          267,
+          264,
+          265,
+          265
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          },
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.4167,
+            "matched_rank": null,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q17",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_5",
+        "latency_ms": 111.51,
+        "top1_score": 0.5306,
+        "mean_topk_score": 0.5052,
+        "retrieved_pages": [
+          303,
+          312,
+          293,
+          291,
+          344
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 3,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q18",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_5",
+        "latency_ms": 166.68,
+        "top1_score": 0.7706,
+        "mean_topk_score": 0.7096,
+        "retrieved_pages": [
+          317,
+          317,
+          318,
+          238,
+          316
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 3,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q19",
+        "in_domain": true,
+        "type": "parafraseada",
+        "section_id": "sec_5",
+        "latency_ms": 92.7,
+        "top1_score": 0.7115,
+        "mean_topk_score": 0.6027,
+        "retrieved_pages": [
+          335,
+          334,
+          335,
+          331,
+          332
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q20",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_5",
+        "latency_ms": 149.22,
+        "top1_score": 0.5877,
+        "mean_topk_score": 0.5299,
+        "retrieved_pages": [
+          309,
+          328,
+          328,
+          333,
+          41
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q21",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_5",
+        "latency_ms": 147.99,
+        "top1_score": 0.8691,
+        "mean_topk_score": 0.6909,
+        "retrieved_pages": [
+          320,
+          320,
+          277,
+          251,
+          319
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q22",
+        "in_domain": true,
+        "type": "entidades_cifras",
+        "section_id": "sec_5",
+        "latency_ms": 164.99,
+        "top1_score": 0.6335,
+        "mean_topk_score": 0.6135,
+        "retrieved_pages": [
+          66,
+          343,
+          87,
+          60,
+          66
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 2,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q23",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_5",
+        "latency_ms": 164.47,
+        "top1_score": 0.7241,
+        "mean_topk_score": 0.7024,
+        "retrieved_pages": [
+          340,
+          43,
+          289,
+          284,
+          288
+        ],
+        "strict_hit": true,
+        "tolerant_hit": true,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 5,
+            "split_recovered": false
+          },
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q24",
+        "in_domain": true,
+        "type": "multiparte",
+        "section_id": "sec_5",
+        "latency_ms": 164.33,
+        "top1_score": 0.7262,
+        "mean_topk_score": 0.5804,
+        "retrieved_pages": [
+          304,
+          302,
+          299,
+          47,
+          304
+        ],
+        "strict_hit": false,
+        "tolerant_hit": false,
+        "any_split_recovered": false,
+        "passage_details": [
+          {
+            "strict": false,
+            "tolerant": false,
+            "word_coverage": 0.0,
+            "matched_rank": null,
+            "split_recovered": false
+          },
+          {
+            "strict": true,
+            "tolerant": true,
+            "word_coverage": 1.0,
+            "matched_rank": 1,
+            "split_recovered": false
+          }
+        ]
+      },
+      {
+        "id": "Q25",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 166.22,
+        "top1_score": 0.228,
+        "mean_topk_score": 0.1944,
+        "retrieved_pages": [
+          61,
+          61,
+          54,
+          52,
+          50
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q26",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 159.1,
+        "top1_score": 0.2663,
+        "mean_topk_score": 0.2076,
+        "retrieved_pages": [
+          241,
+          249,
+          244,
+          241,
+          241
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q27",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 123.88,
+        "top1_score": 0.2684,
+        "mean_topk_score": 0.2516,
+        "retrieved_pages": [
+          272,
+          76,
+          240,
+          75,
+          79
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q28",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 155.13,
+        "top1_score": 0.4161,
+        "mean_topk_score": 0.3911,
+        "retrieved_pages": [
+          307,
+          309,
+          43,
+          307,
+          308
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q29",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 120.86,
+        "top1_score": 0.4704,
+        "mean_topk_score": 0.4533,
+        "retrieved_pages": [
+          277,
+          320,
+          79,
+          80,
+          101
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      },
+      {
+        "id": "Q30",
+        "in_domain": false,
+        "type": "fuera_dominio",
+        "section_id": null,
+        "latency_ms": 161.26,
+        "top1_score": 0.6223,
+        "mean_topk_score": 0.6104,
+        "retrieved_pages": [
+          314,
+          39,
+          253,
+          222,
+          217
+        ],
+        "strict_hit": null,
+        "tolerant_hit": null,
+        "any_split_recovered": false,
+        "passage_details": []
+      }
+    ],
+    "index_seconds": 22.14,
+    "num_chunks": 800
+  }
+}

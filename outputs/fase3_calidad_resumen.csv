@@ -1,0 +1,6 @@
+Grupo,RAG directo (Fase 2),Agente con RAG (Fase 3)
+Solo dominio (24),15C / 4P / 5I  (62.5% correctas),20C / 3P / 1I  (83.3% correctas)
+  - parafraseada (9),6C / 1P / 2I  (66.7% correctas),8C / 1P / 0I  (88.9% correctas)
+  - entidades_cifras (9),8C / 1P / 0I  (88.9% correctas),7C / 1P / 1I  (77.8% correctas)
+  - multiparte (6),1C / 2P / 3I  (16.7% correctas),5C / 1P / 0I  (83.3% correctas)
+Fuera de dominio (6) [separado],6/6 abstenciones sin alucinar (6/6 búsquedas inútiles),6C / 0P / 0I (0/6 búsquedas)

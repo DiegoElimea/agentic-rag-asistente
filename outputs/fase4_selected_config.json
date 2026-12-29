@@ -1,0 +1,11 @@
+{
+  "extension": "Option A - Hybrid BM25 + Dense (RRF)",
+  "selected_variant": "hibrida_rrf_50_50",
+  "rrf_k": 60,
+  "candidate_k": 100,
+  "dense_weight": 0.5,
+  "bm25_weight": 0.5,
+  "recall_strict": 0.9167,
+  "recall_tolerant": 0.9167,
+  "mrr_at_5": 0.7306
+}
